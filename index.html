@@ -5,12 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>JavaScript-Grundgerüst</title>
     <script src="script.js" defer></script>
+    <style>
+      .container {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .square {
+        height: 200px;
+        width: 200px;
+        background-color: tomato;
+      }
+    </style>
   </head>
   <body>
       <button id="addButton" onClick="addSquare()">Add</button>
       <button id="removeButton" onClick="removeSquare()">Remove</button>
       <span id="counter">0</span>
-      <div class="container">
+      <div id="container" class="container">
 
       </div>
   </body>
